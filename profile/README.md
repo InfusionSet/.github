@@ -5,3 +5,12 @@
 Open-source research into insulin pump interoperability, toward
 community automated insulin delivery (AID) systems like AndroidAPS,
 Loop, and Trio.
+
+## Twiist
+
+| Project | What it is |
+| --- | --- |
+| [TwiistOff](https://github.com/InfusionSet/TwiistOff) · [docs](https://infusionset.github.io/TwiistOff/) | Proof-of-concept Twiist driver and bench tool, plus docs for building open-source AID pump drivers |
+| [TwiistKit](https://github.com/InfusionSet/TwiistKit) | LoopKit pump manager for Twiist (Loop and Trio) |
+| [AndroidAPS `twiist` branch](https://github.com/InfusionSet/AndroidAPS/tree/twiist) | Twiist pump driver for AndroidAPS |
+| [CassetteSpoof](https://github.com/InfusionSet/CassetteSpoof) · [site](https://infusionset.github.io/CassetteSpoof/) | GS1 DataMatrix generator for Twiist cassette labels |
