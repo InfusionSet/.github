@@ -21,7 +21,7 @@ This is all still a work in progress.
 | [Trio `twiist` branch](https://github.com/InfusionSet/Trio/tree/twiist) | Trio built with TwiistKit. We have no Apple ID: only confirmed to compile, no testing has been done |
 
 
-Useful tools that came out of the effort that are easy for use now
+Useful tools that came out of the effort that are ready for use now
 
 | Project | What it is |
 | --- | --- |
