@@ -18,11 +18,6 @@ This is all still a work in progress.
 | Project | What it is |
 | --- | --- |
 | [TwiistOff](https://github.com/InfusionSet/TwiistOff) · [docs](https://infusionset.github.io/TwiistOff/) | Proof-of-concept Twiist driver and bench tool, plus docs for building open-source AID pump drivers |
-| [TwiistKit](https://github.com/InfusionSet/TwiistKit) | LoopKit pump manager for Twiist (Loop and Trio) |
-| [AndroidAPS `twiist` branch](https://github.com/InfusionSet/AndroidAPS/tree/twiist) | Twiist pump driver for AndroidAPS |
-| [LoopWorkspace `twiist` branch](https://github.com/InfusionSet/LoopWorkspace/tree/twiist) | Loop built with TwiistKit. We have no Apple ID: only confirmed to compile, no testing has been done |
-| [Trio `twiist` branch](https://github.com/InfusionSet/Trio/tree/twiist) | Trio built with TwiistKit. We have no Apple ID: only confirmed to compile, no testing has been done |
-
 
 Useful tools that came out of the effort that are ready for use now
 
