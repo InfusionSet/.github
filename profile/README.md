@@ -22,7 +22,6 @@ This is all still a work in progress.
 | [AndroidAPS `twiist` branch](https://github.com/InfusionSet/AndroidAPS/tree/twiist) | Twiist pump driver for AndroidAPS |
 | [LoopWorkspace `twiist` branch](https://github.com/InfusionSet/LoopWorkspace/tree/twiist) | Loop built with TwiistKit. We have no Apple ID: only confirmed to compile, no testing has been done |
 | [Trio `twiist` branch](https://github.com/InfusionSet/Trio/tree/twiist) | Trio built with TwiistKit. We have no Apple ID: only confirmed to compile, no testing has been done |
-| [Phantom](https://github.com/InfusionSet/Phantom) | Simulated type-1 diabetic patient in one Docker container, for bench-testing AndroidAPS, Loop and Trio through Nightscout. Early: the model is being written |
 
 
 Useful tools that came out of the effort that are ready for use now
@@ -30,3 +29,11 @@ Useful tools that came out of the effort that are ready for use now
 | Project | What it is |
 | --- | --- |
 | [CassetteSpoof](https://github.com/InfusionSet/CassetteSpoof) · [site](https://infusionset.github.io/CassetteSpoof/) | GS1 DataMatrix generator for Twiist cassette labels |
+
+## Simulation
+
+Tools useful in the development of drivers.
+
+| Project | What it is |
+| --- | --- |
+| [Phantom](https://github.com/InfusionSet/Phantom) | Simulated type-1 diabetic patient in one Docker container, for bench-testing AndroidAPS, Loop and Trio through Nightscout. Early: the model is being written |
