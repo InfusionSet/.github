@@ -17,7 +17,7 @@ This is all still a work in progress.
 
 | Project | What it is |
 | --- | --- |
-| [TwiistOff](https://github.com/InfusionSet/TwiistOff) · [docs](https://infusionset.github.io/TwiistOff/) | Proof-of-concept Twiist driver and bench tool, plus docs for building open-source AID pump drivers |
+| [twiist-protocol](https://github.com/InfusionSet/twiist-protocol) | What is known about the Twiist Bluetooth protocol and where the reverse-engineering work stands. Docs only, no code. Bench hardware only. |
 
 Useful tools that came out of the effort that are ready for use now
 
